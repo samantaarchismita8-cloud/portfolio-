@@ -1,0 +1,6 @@
+* text=auto
+*.pdf binary
+*.ttf binary
+*.webp binary
+*.png binary
+*.jpg binary
